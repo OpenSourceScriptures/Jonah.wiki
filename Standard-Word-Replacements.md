@@ -8,3 +8,7 @@ There may be situations in which contextually this does not hold true, but in mo
 * hast = have
 * wherefore = therefore
 * heardest = heard
+* didst = did
+* knoweth = knows
+* doest = do
+* madest = made
